@@ -13,7 +13,7 @@ I'm Gamerz32 — gamer and all-around tech enthusiast.
 
 ### Skills & Tech
 
-- Languages: JavaScript (learning)
+- Languages: JavaScript (learning), Python (learning)
 
 ### Featured projects
 
