@@ -18,6 +18,7 @@ I'm Gamerz32 — gamer and all-around tech enthusiast.
 ### Featured projects
 
 - Check my repositories for random stuff (If i remind myself to update this).
+- Game-Server-Manager-HA : Game Server Manager App for Home Assistant
 
 ### Find me
 
