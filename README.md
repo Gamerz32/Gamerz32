@@ -1,6 +1,6 @@
-## Hi there 👋
+# Hi there 👋
 
-I'm Gamerz32 — gamer and all-around tech enthusiast.
+## I'm Gamerz32 — gamer and all-around tech enthusiast.
 
 ### About me
 
