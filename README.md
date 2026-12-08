@@ -15,29 +15,29 @@
 
 - Languages: JavaScript (learning), Python (learning)
 
-### Systèmes d'exploitation — 420-239-AH
+### Operating Systems — 420-239-AH
 
-Compétences développées dans le cours :
+Skills developed in this course:
 
-- **Administrer** un système Linux : utilisateurs, groupes et droits d'accès
-- **Gérer** les processus et la mémoire : tâches en arrière-plan, mémoire vive et fichier d'échange (swap)
-- **Écrire** des scripts shell (Bash) : variables, paramètres, conditions et boucles
-- **Manipuler** le système de fichiers : redirection, tubes, filtres et archivage
+- **Administer** a Linux system: users, groups and access rights
+- **Manage** processes and memory: background tasks, RAM and swap file
+- **Write** shell scripts (Bash): variables, parameters, conditions and loops
+- **Handle** the file system: redirection, pipes, filters and archiving
 
 ```bash
-# Tâches en arrière-plan : lancer, lister, arrêter
+# Background tasks: start, list, stop
 tail -f /dev/null &
 jobs
 kill %1
 
-# Mémoire : consulter l'état et créer un fichier d'échange (swap)
+# Memory: check status and create a swap file
 free -h
 sudo dd if=/dev/zero of=/swaprev bs=1M count=64
 sudo chmod 600 /swaprev
 sudo mkswap /swaprev
 sudo swapon /swaprev
 
-# Droits d'accès : vérifier et modifier les permissions d'un fichier
+# Access rights: check and change a file's permissions
 stat -c %a affiche.txt
 chmod 644 affiche.txt
 ls -l affiche.txt
