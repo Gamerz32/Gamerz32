@@ -22,9 +22,9 @@ I'm Gamerz32 — gamer and all-around tech enthusiast.
 
 ### Find me
 
-- LinkedIn: https://www.linkedin.com/in/samuel-ferland-954172209
+- LinkedIn: [LinkedIn Profile](https://www.linkedin.com/in/samuelferland73/)
 - Discord: Gamerz32#7372
-- Twitter/X: https://twitter.com/samuelferland73
+- Twitter/X: [Twitter Profile](https://twitter.com/samuelferland73)
 
 ---
 
