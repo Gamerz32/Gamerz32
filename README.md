@@ -24,24 +24,10 @@ Skills developed in this course:
 - **Write** shell scripts (Bash): variables, parameters, conditions and loops
 - **Handle** the file system: redirection, pipes, filters and archiving
 
-```bash
-# Background tasks: start, list, stop
-tail -f /dev/null &
-jobs
-kill %1
-
-# Memory: check status and create a swap file
-free -h
-sudo dd if=/dev/zero of=/swaprev bs=1M count=64
-sudo chmod 600 /swaprev
-sudo mkswap /swaprev
-sudo swapon /swaprev
-
-# Access rights: check and change a file's permissions
-stat -c %a affiche.txt
-chmod 644 affiche.txt
-ls -l affiche.txt
-```
+### Background tasks: start, list, stop
+- tail -f /dev/null &
+- jobs
+- kill %1
 
 ### Featured projects
 
