@@ -13,23 +13,10 @@
 
 ### Skills & Tech
 
-- Languages: JavaScript (learning), Python (learning)
+#### Programming Languages
 
-### Operating Systems — 420-239-AH
-
-Skills developed in this course:
-
-- **Administer** a Linux system: users, groups and access rights
-- **Manage** processes and memory: background tasks, RAM and swap file
-- **Write** shell scripts (Bash): variables, parameters, conditions and loops
-- **Handle** the file system: redirection, pipes, filters and archiving
-
-### Background tasks: start, list, stop
-```
-tail -f /dev/null &
-jobs
-kill %1
-```
+- JavaScript (learning)
+- Python (learning)
 
 ### Featured projects
 
