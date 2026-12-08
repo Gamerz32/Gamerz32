@@ -18,7 +18,7 @@
 ### Featured projects
 
 - Check my repositories for random stuff (If i remind myself to update this).
-- Game-Server-Manager-HA : Game Server Manager App for Home Assistant
+- [Game-Server-Manager-HA](https://github.com/Gamerz32/Game-Server-Manager-HA) : Game Server Manager App for Home Assistant
 
 ### Find me
 
