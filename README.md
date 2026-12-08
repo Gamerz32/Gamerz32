@@ -24,10 +24,11 @@ Skills developed in this course:
 - **Write** shell scripts (Bash): variables, parameters, conditions and loops
 - **Handle** the file system: redirection, pipes, filters and archiving
 
-### Background tasks: start, list, stop
-- tail -f /dev/null &
-- jobs
-- kill %1
+``` Background tasks: start, list, stop
+tail -f /dev/null &
+jobs
+kill %1
+```
 
 ### Featured projects
 
